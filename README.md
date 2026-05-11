@@ -60,7 +60,7 @@ A lightning-fast parallel file search engine with real-time SFML GUI, featuring 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/FileExplorer.git
+git clone https://github.com/abuba-akar0/FileExplorer.git
 cd FileExplorer
 
 # Create build directory and configure
@@ -162,7 +162,7 @@ sudo apt-get install -y \
     libpthread-stubs0-dev
 
 # Clone and build
-git clone https://github.com/yourusername/FileExplorer.git
+git clone https://github.com/abuba-akar0/FileExplorer.git
 cd FileExplorer
 mkdir build && cd build
 cmake ..
@@ -318,11 +318,11 @@ Our implementation uses a **work-stealing scheduler** pattern:
 4. **Scalability**: Efficiently scales from 2 to 32+ cores
 
 ```
-┌─────────────┐
-│ Main Thread │
-└──────┬──────┘
-       │
-   ┌───┴───┬────────┬────────┐
+        ┌─────────────┐
+        │ Main Thread │
+        └──────┬──────┘
+               │
+   ┌──────┬────┴────┬────────┐
    │       │        │        │
 ┌──▼──┐ ┌─▼──┐  ┌──▼──┐  ┌──▼──┐
 │ W1  │ │ W2 │  │ W3  │  │ W4  │  (Worker Threads)
@@ -451,7 +451,7 @@ gdb ./file_explorer
 
 ```bash
 # Clone with submodules
-git clone --recursive https://github.com/yourusername/FileExplorer.git
+git clone --recursive https://github.com/abuba-akar0/FileExplorer.git
 cd FileExplorer
 
 # Build with debug symbols and verbose output
