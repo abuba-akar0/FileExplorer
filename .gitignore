@@ -1,0 +1,39 @@
+# CMake build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Build artifacts
+*.o
+*.a
+# *.lib
+# *.dll
+*.exe
+*.so
+*.dylib
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Benchmarks (can be regenerated)
+benchmarks/results.csv
+benchmarks/speedup_chart.png
+benchmarks/__pycache__/
+
